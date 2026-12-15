@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mendeketip-web.github.io/qorongu-orman/sitemap.xml
